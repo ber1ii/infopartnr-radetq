@@ -17,7 +17,7 @@ const clients: Client[] = [
   { name: 'DMac', photo: 'DMac.jpg' },
   { name: 'Dylan Wilson', photo: 'Dylan Wilson.jpg' },
   { name: 'Nathan Nazareth', photo: 'Nathan Nazareth.jpg' },
-  { name: 'Tim Chanut', photo: 'Tim Chanut.png' },
+  { name: 'Timoté Chanut', photo: 'Timoté Chanut.png' },
 ];
 
 // Duplicated so the loop covers wide screens seamlessly

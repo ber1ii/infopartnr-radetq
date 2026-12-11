@@ -1,6 +1,5 @@
 import React from "react";
 import { WistiaEmbed } from "../ui/WistiaEmbed";
-import { BookCallButton } from "../ui/BookCallButton";
 
 type Study = {
   name: string;

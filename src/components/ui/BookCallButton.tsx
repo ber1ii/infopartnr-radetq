@@ -1,6 +1,6 @@
 import React from "react";
 
-const BOOKING_URL = "https://calendly.com/dusan-infopartnr/45min";
+const BOOKING_URL = "https://form.typeform.com/to/umn1pnWL";
 
 export const BookCallButton: React.FC<{ className?: string }> = ({ className = "" }) => (
   <a

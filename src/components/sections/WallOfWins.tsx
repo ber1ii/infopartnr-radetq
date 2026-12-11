@@ -61,9 +61,9 @@ export const WallOfWins: React.FC = () => (
       <div className="mb-10 text-center md:mb-12">
         <span className="eyebrow mb-3 block text-[11px] text-[#4D65FF]">Wall of Wins</span>
         <h2 className="display-md text-zinc-900 dark:text-white">
-          $1M/mo across our channels.
+          $3M+ collected with YouTube.
           <br />
-          Here are the receipts.
+          Here's what our clients have to say.
         </h2>
         <p className="mt-4 text-sm text-zinc-500 dark:text-zinc-400 md:text-base">
           Real screenshots. Real analytics. Every single one from a client channel we manage.

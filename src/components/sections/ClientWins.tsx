@@ -12,37 +12,6 @@ type Study = {
 
 const studies: Study[] = [
   {
-    name: "Baxate",
-    photo: "Baxate.jpg",
-    id: "gazyu7ro7g",
-    title: "3,500 to 12,000+ YouTube Subscribers",
-    bullets: [
-      <>
-        Grew monthly YouTube views by <b>6x</b>, from 2,500 to 15,000+.
-      </>,
-      <>
-        Monetized his YouTube channel in under two months and generated{" "}
-        <b>1M+ short-form views</b>.
-      </>,
-    ],
-  },
-  {
-    name: "DMAC",
-    photo: "DMac.jpg",
-    id: "ylf4tu9pre",
-    title: "60,000 to 166,000+ Subscribers",
-    bullets: [
-      <>
-        Scaled monthly ad revenue from $750 to <b>$2,500+</b>, without
-        sponsorships during the initial growth period.
-      </>,
-      <>
-        Generated <b>1M+ long-form views in just 3 months</b>, expanding beyond
-        his short-form audience.
-      </>,
-    ],
-  },
-  {
     name: "Damaris Avila",
     photo: "Damaris Trades.jpg",
     id: "4dlocr0hw5",
@@ -70,6 +39,39 @@ const studies: Study[] = [
       <>
         Built a YouTube-driven acquisition system that generated{" "}
         <b>$120K in cash collected in a single month</b>.
+      </>,
+    ],
+  },
+  {
+    
+    name: "Baxate",
+    photo: "Baxate.jpg",
+    id: "gazyu7ro7g",
+    title: "3,500 to 12,000+ YouTube Subscribers",
+    bullets: [
+      <>
+        Grew monthly YouTube views by <b>6x</b>, from 2,500 to 15,000+.
+      </>,
+      <>
+        Monetized his YouTube channel in under two months and generated{" "}
+        <b>1M+ short-form views</b>.
+      </>,
+    ],
+  },
+  {
+    
+    name: "DMAC",
+    photo: "DMac.jpg",
+    id: "ylf4tu9pre",
+    title: "60,000 to 166,000+ Subscribers",
+    bullets: [
+      <>
+        Scaled monthly ad revenue from $750 to <b>$2,500+</b>, without
+        sponsorships during the initial growth period.
+      </>,
+      <>
+        Generated <b>1M+ long-form views in just 3 months</b>, expanding beyond
+        his short-form audience.
       </>,
     ],
   },

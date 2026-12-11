@@ -7,6 +7,7 @@ import { ClientWins } from "./components/sections/ClientWins";
 import { CTASection } from "./components/sections/CTASection";
 import { Analytics } from "@vercel/analytics/react";
 import { TypeformSection } from "./components/sections/TypeformSection";
+import { ProcessSection } from "./components/sections/ProcessSection";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <main id="top">
           <Hero />
           <TypeformSection />
+          <ProcessSection />
           <ClientStrip />
           <WallOfWins />
           <ClientWins />

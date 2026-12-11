@@ -15,9 +15,9 @@ function App() {
       <div className="min-h-screen bg-white dark:bg-[#0A0A0A] text-zinc-900 dark:text-white transition-colors duration-300 selection:bg-[#4D65FF] selection:text-white">
         <main id="top">
           <Hero />
+          <ClientStrip />
           <TypeformSection />
           <ProcessSection />
-          <ClientStrip />
           <WallOfWins />
           <ClientWins />
           <CTASection />

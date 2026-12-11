@@ -8,7 +8,7 @@ export const Footer: React.FC = () => {
 
   return (
     <footer className="section-x py-10 md:py-12 border-t border-zinc-200 dark:border-zinc-900 bg-white dark:bg-[#0A0A0A] transition-colors duration-300">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 sm:flex-row sm:gap-6">
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8">
         <a href="#top" onClick={handleScrollToTop} aria-label="Infopartnr home">
           <img src="/assets/logo/infopartnr.svg" alt="Infopartnr" className="h-7 w-auto block dark:hidden" />
           <img src="/assets/logo/infopartnr-white.svg" alt="Infopartnr" className="h-7 w-auto hidden dark:block" />

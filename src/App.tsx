@@ -6,6 +6,7 @@ import { WallOfWins } from "./components/sections/WallOfWins";
 import { ClientWins } from "./components/sections/ClientWins";
 import { CTASection } from "./components/sections/CTASection";
 import { Analytics } from "@vercel/analytics/react";
+import { TypeformSection } from "./components/sections/TypeformSection";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <div className="min-h-screen bg-white dark:bg-[#0A0A0A] text-zinc-900 dark:text-white transition-colors duration-300 selection:bg-[#4D65FF] selection:text-white">
         <main id="top">
           <Hero />
+          <TypeformSection />
           <ClientStrip />
           <WallOfWins />
           <ClientWins />

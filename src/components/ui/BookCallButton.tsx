@@ -7,7 +7,7 @@ export const BookCallButton: React.FC<{ className?: string }> = ({ className = "
     href={BOOKING_URL}
     target="_blank"
     rel="noopener noreferrer"
-    className={`grad-blue inline-flex items-center justify-center rounded-md px-10 py-4 text-lg font-medium text-white shadow-[0_16px_32px_-12px_rgba(77,101,255,0.65)] transition-all duration-300 hover:-translate-y-0.5 sm:px-14 sm:py-5 ${className}`}
+    className={`grad-blue inline-flex items-center justify-center rounded-md px-12 py-5 text-xl font-medium text-white shadow-[0_16px_32px_-12px_rgba(77,101,255,0.65)] transition-all duration-300 hover:-translate-y-0.5 sm:px-16 sm:py-6 ${className}`}
   >
     Book a call
   </a>

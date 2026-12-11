@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300..700&display=swap");
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -13,7 +13,7 @@
   }
 
   body {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: "Inter", sans-serif;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -41,7 +41,7 @@
   }
 
   .grad-blue {
-    background-image: linear-gradient(135deg, #4D65FF 0%, #2E43E0 100%);
+    background-image: linear-gradient(135deg, #4d65ff 0%, #2e43e0 100%);
   }
 
   /* NEW: one consistent horizontal rhythm for every section, replacing the
@@ -53,7 +53,7 @@
   /* NEW: single definition for the small uppercase mono labels used as
      section eyebrows, so every "STEP 01", "FAQ", "PROOF" etc. matches. */
   .eyebrow {
-    @apply text-[11px] font-mono font-medium tracking-[0.2em] uppercase;
+    @apply text-[11px] font-medium tracking-[0.2em] uppercase;
   }
 
   /* Custom Marquee Animation (Left to Right) */
@@ -65,8 +65,12 @@
   }
 
   @keyframes marquee-ltr {
-    0% { transform: translateX(-50%); }
-    100% { transform: translateX(0%); }
+    0% {
+      transform: translateX(-50%);
+    }
+    100% {
+      transform: translateX(0%);
+    }
   }
 
   /* NEW: signature "scrubber" motif — a playhead drifting along a timeline,
@@ -77,8 +81,13 @@
   }
 
   @keyframes scrub {
-    0%, 100% { left: 0%; }
-    50% { left: calc(100% - 0.75rem); }
+    0%,
+    100% {
+      left: 0%;
+    }
+    50% {
+      left: calc(100% - 0.75rem);
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -86,5 +95,22 @@
     .animate-marquee-ltr {
       animation: none;
     }
+  }
+}
+
+@keyframes wall-down {
+  from {
+    transform: translateY(calc(var(--h) * -1));
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes marquee-up {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
   }
 }

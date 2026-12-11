@@ -1,72 +1,39 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { useTheme } from '../../context/ThemeContext';
+import React from "react";
+import { motion } from "framer-motion";
+import { BookCallButton } from "../ui/BookCallButton";
 
-const TYPEFORM_URL = "https://calendly.com/dusan-infopartnr/45min";
+export const CTASection: React.FC = () => (
+  <section
+    id="cta-section"
+    className="section-x relative overflow-hidden border-t border-zinc-200 bg-white py-16 text-center transition-colors duration-300 dark:border-zinc-900 dark:bg-[#0A0A0A] md:py-28"
+  >
+    <div className="pointer-events-none absolute left-1/2 top-1/2 h-[400px] w-[400px] -translate-x-1/2 -translate-y-1/2 bg-[radial-gradient(ellipse_at_center,rgba(77,101,255,0.10),transparent_60%)] md:h-[600px] md:w-[600px]" />
 
-export const CTASection: React.FC = () => {
-  const { theme } = useTheme();
-  const isDark = theme === 'dark';
-
-  return (
-    <section
-      id="cta-section"
-      className={`section-x relative overflow-hidden py-32 text-center transition-colors duration-500 ${
-        isDark ? "bg-[#0A0A0A] text-white" : "bg-white text-zinc-900"
-      }`}
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+      className="relative mx-auto flex max-w-3xl flex-col items-center"
     >
-      {/* Echo of the Hero's signature scrubber line, very faint, as a
-         full-width background texture rather than a literal control. */}
-      <div className={`absolute inset-x-0 top-1/2 -translate-y-1/2 h-px bg-gradient-to-r from-transparent ${
-        isDark ? "via-[#4D65FF]/25" : "via-[#4D65FF]/15"
-      } to-transparent pointer-events-none`} />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[radial-gradient(ellipse_at_center,rgba(77,101,255,0.10),transparent_60%)] pointer-events-none" />
+      <span className="eyebrow mb-4 block text-[#4D65FF]">Next step</span>
 
-      <div className="relative max-w-4xl mx-auto flex flex-col items-center">
+      <h2 className="text-[1.75rem] font-medium leading-[1.2] tracking-tight text-zinc-900 dark:text-white sm:text-4xl md:text-5xl">
+        Ready to make YouTube your{" "}
+        <span className="text-[#4D65FF]">#1 source of clients?</span>
+      </h2>
 
-        {/* Headline */}
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, ease: [0.215, 0.610, 0.355, 1.000] }}
-          className="text-4xl md:text-6xl font-normal tracking-tight leading-[1.15] max-w-3xl mb-8"
-        >
-          Ready to make YouTube <br /> your <br />
-          <span className="text-blue-400 italic font-serif font-medium">#1 source of clients?</span>
-        </motion.h2>
+      <p className="mt-5 max-w-2xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-400 md:mt-6 md:text-lg">
+        Book a call and we'll look at your offer and your audience, then map out
+        exactly what your channel and funnel could look like. You'll know
+        whether it's a fit by the end of the call.
+      </p>
 
-        {/* Sub-description */}
-        <motion.p
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.2, duration: 0.6 }}
-          className={`text-base md:text-lg max-w-2xl mb-10 leading-relaxed ${isDark ? "text-zinc-400" : "text-zinc-600"}`}
-        >
-          Book a call and we'll look at your offer and your audience, then <br className="hidden md:inline" />
-          map out exactly what your channel and funnel could look like. <br className="hidden md:inline" /> You'll 
-          know whether it's a fit by the end of the call.
-        </motion.p>
+      <BookCallButton className="mt-8 w-full sm:w-auto md:mt-10" />
 
-        {/* Dynamic Typeform Button */}
-        <motion.a
-          href={TYPEFORM_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          whileHover={{ scale: 1.03 }}
-          whileTap={{ scale: 0.98 }}
-          className="grad-blue text-white px-8 py-4 rounded-full font-medium inline-flex items-center gap-2 shadow-[0_16px_32px_-12px_rgba(77,101,255,0.65)] transition-shadow hover:shadow-[0_16px_32px_-6px_rgba(77,101,255,0.85)]"
-        >
-          Book a Call <span className="text-xl">→</span>
-        </motion.a>
-
-        {/* Bottom Trust Tags */}
-        <p className={`text-xs mt-8 tracking-wide ${isDark ? "text-zinc-600" : "text-zinc-400"}`}>
-          90-day guarantee · By application only · Month to month
-        </p>
-
-      </div>
-    </section>
-  );
-};
+      <p className="mt-6 text-xs tracking-wide text-zinc-400 dark:text-zinc-600">
+        90-day guarantee · By application only · Month to month
+      </p>
+    </motion.div>
+  </section>
+);

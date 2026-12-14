@@ -15,14 +15,14 @@ const studies: Study[] = [
     name: "Damaris Avila",
     photo: "Damaris Trades.jpg",
     id: "4dlocr0hw5",
-    title: "$60K–70K in Revenue From YouTube",
+    title: "$500K+ in Revenue From YouTube",
     bullets: [
       <>
-        Generated <b>50,000 views and 200+ applications</b> from a single
+        Generated <b>250,000 views and 200+ applications</b> from a single
         YouTube video.
       </>,
       <>
-        Scaled from 800 to <b>4,800 subscribers in under a month</b>, turning
+        Scaled from 800 to <b>20,300 subscribers in 12 months</b>, turning
         organic content into a consistent source of sales calls.
       </>,
     ],
@@ -43,7 +43,6 @@ const studies: Study[] = [
     ],
   },
   {
-    
     name: "Baxate",
     photo: "Baxate.jpg",
     id: "gazyu7ro7g",
@@ -59,7 +58,6 @@ const studies: Study[] = [
     ],
   },
   {
-    
     name: "DMAC",
     photo: "DMac.jpg",
     id: "ylf4tu9pre",

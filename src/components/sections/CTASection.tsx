@@ -30,10 +30,6 @@ export const CTASection: React.FC = () => (
       </p>
 
       <BookCallButton className="mt-8 w-full sm:w-auto md:mt-10" />
-
-      <p className="mt-6 text-xs tracking-wide text-zinc-400 dark:text-zinc-600">
-        90-day guarantee · By application only · Month to month
-      </p>
     </motion.div>
   </section>
 );
